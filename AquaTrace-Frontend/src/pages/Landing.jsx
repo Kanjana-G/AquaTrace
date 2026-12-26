@@ -1,0 +1,12 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight, Droplets, MapPinned, MessageCircle, Waves } from 'lucide-react';
+
+export default function Landing() {
+  return <div className="landing">
+    <nav className="landing-nav"><Link to="/" className="brand"><span className="brand-mark"><Waves size={21}/></span><span>Aqua<span>Trace</span></span></Link><div className="landing-nav-links"><a href="#platform">Platform</a><a href="#mission">Our focus</a><Link to="/login" className="nav-login">Log in</Link><Link to="/register" className="button button-dark button-small">Join the community <ArrowUpRight size={15}/></Link></div></nav>
+    <section className="hero" id="platform"><div className="hero-copy"><div className="eyebrow light-eyebrow"><span className="pulse-dot"/> COMMUNITY-POWERED WATER INTELLIGENCE</div><h1>Understand the water beneath <em>your feet.</em></h1><p>A shared space to explore groundwater observations, follow monitoring trends, and bring local water concerns into view.</p><div className="hero-actions"><Link to="/register" className="button button-lime">Get started <ArrowUpRight size={17}/></Link><Link to="/login" className="button button-outline">Explore your portal</Link></div><div className="hero-footnote">LOCAL OBSERVATIONS. CLEARER PICTURE. BETTER DECISIONS.</div></div><div className="hero-art"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="water-core"><Droplets size={58}/><span>GROUND<br/>WATER</span></div><div className="floating-tag tag-one"><span className="tag-dot"/> Monitoring data</div><div className="floating-tag tag-two"><MapPinned size={15}/> Local stations</div><div className="floating-tag tag-three"><MessageCircle size={15}/> Community voice</div></div></section>
+    <section className="feature-strip" id="mission"><div><span className="feature-number">01 / OBSERVE</span><h3>Explore station readings</h3><p>View monitoring locations and recorded groundwater levels.</p></div><div><span className="feature-number">02 / UNDERSTAND</span><h3>Follow the trend</h3><p>Compare recorded observations over time, with context.</p></div><div><span className="feature-number">03 / PARTICIPATE</span><h3>Share local knowledge</h3><p>Post observations and submit issues or location suggestions.</p></div></section>
+    <footer className="landing-footer"><span>© 2026 AQUATRACE</span><span>GROUNDWATER MONITORING · COMMUNITY PARTICIPATION</span></footer>
+  </div>;
+}
